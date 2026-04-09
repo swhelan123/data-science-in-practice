@@ -1,21 +1,16 @@
 collect-f1-data:
+  image: python:3.11
   tags:
     - rpi
   cache:
     key: fastf1-data-v1
     paths:
       - data/raw/f1/cache/
-    policy: pull-push
   before_script:
+    - pip install -r requirements.txt jupyter nbconvert
     - mkdir -p data/raw/f1/cache
   script:
-    - jupyter execute notebooks/1000_data/1000_collect_f1_race_results.ipynb
+    - jupyter nbconvert --to notebook --execute notebooks/1000_data/1000_collect_f1_race_results.ipynb
   artifacts:
-    name: "f1-race-results-$CI_PIPELINE_IID"
     paths:
       - data/raw/f1/all_seasons_race_results.csv
-    expire_in: 30 days
-    when: always
-  rules:
-    - if: $CI_PIPELINE_SOURCE == "schedule"
-    - if: $CI_PIPELINE_SOURCE == "web"
