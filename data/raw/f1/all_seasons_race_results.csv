@@ -1,0 +1,493 @@
+Driver,Constructor,GridPosition,FinishPosition,Season,Round,Race,Circuit,Rainfall,TrackType,DownforceLevel
+BOT,Mercedes,1.0,1.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+LEC,Ferrari,7.0,2.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+NOR,McLaren,3.0,3.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+HAM,Mercedes,5.0,4.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+SAI,McLaren,8.0,5.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+PER,Racing Point,6.0,6.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+GAS,AlphaTauri,12.0,7.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+OCO,Renault,14.0,8.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+GIO,Alfa Romeo Racing,18.0,9.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+VET,Ferrari,11.0,10.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+LAT,Williams,20.0,11.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+KVY,AlphaTauri,13.0,12.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+ALB,Red Bull Racing,4.0,13.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+RAI,Alfa Romeo Racing,19.0,14.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+RUS,Williams,17.0,15.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+GRO,Haas F1 Team,15.0,16.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+MAG,Haas F1 Team,16.0,17.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+STR,Racing Point,9.0,18.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+RIC,Renault,10.0,19.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+VER,Red Bull Racing,2.0,20.0,2020,1,Austrian Grand Prix,Austrian,0,permanent,medium
+HAM,Mercedes,1.0,1.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+BOT,Mercedes,4.0,2.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+VER,Red Bull Racing,2.0,3.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+ALB,Red Bull Racing,6.0,4.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+NOR,McLaren,9.0,5.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+PER,Racing Point,17.0,6.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+STR,Racing Point,12.0,7.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+RIC,Renault,8.0,8.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+SAI,McLaren,3.0,9.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+KVY,AlphaTauri,13.0,10.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+RAI,Alfa Romeo Racing,16.0,11.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+MAG,Haas F1 Team,15.0,12.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+GIO,Alfa Romeo Racing,19.0,14.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+GAS,AlphaTauri,7.0,15.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+RUS,Williams,11.0,16.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+LAT,Williams,18.0,17.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+OCO,Renault,5.0,18.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+LEC,Ferrari,14.0,19.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+VET,Ferrari,10.0,20.0,2020,2,Styrian Grand Prix,Styrian,1,permanent,medium
+HAM,Mercedes,1.0,1.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+VER,Red Bull Racing,7.0,2.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+BOT,Mercedes,2.0,3.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+STR,Racing Point,3.0,4.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+ALB,Red Bull Racing,13.0,5.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+VET,Ferrari,5.0,6.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+PER,Racing Point,4.0,7.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+RIC,Renault,11.0,8.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+SAI,McLaren,9.0,9.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+LEC,Ferrari,6.0,11.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+KVY,AlphaTauri,17.0,12.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+NOR,McLaren,8.0,13.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+OCO,Renault,14.0,14.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+RAI,Alfa Romeo Racing,20.0,15.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+GIO,Alfa Romeo Racing,19.0,17.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+RUS,Williams,12.0,18.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+LAT,Williams,15.0,19.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+GAS,AlphaTauri,10.0,20.0,2020,3,Hungarian Grand Prix,Hungarian,1,permanent,high
+HAM,Mercedes,1.0,1.0,2020,4,British Grand Prix,British,0,permanent,medium
+VER,Red Bull Racing,3.0,2.0,2020,4,British Grand Prix,British,0,permanent,medium
+LEC,Ferrari,4.0,3.0,2020,4,British Grand Prix,British,0,permanent,medium
+RIC,Renault,8.0,4.0,2020,4,British Grand Prix,British,0,permanent,medium
+NOR,McLaren,5.0,5.0,2020,4,British Grand Prix,British,0,permanent,medium
+OCO,Renault,9.0,6.0,2020,4,British Grand Prix,British,0,permanent,medium
+GAS,AlphaTauri,11.0,7.0,2020,4,British Grand Prix,British,0,permanent,medium
+ALB,Red Bull Racing,12.0,8.0,2020,4,British Grand Prix,British,0,permanent,medium
+STR,Racing Point,6.0,9.0,2020,4,British Grand Prix,British,0,permanent,medium
+VET,Ferrari,10.0,10.0,2020,4,British Grand Prix,British,0,permanent,medium
+BOT,Mercedes,2.0,11.0,2020,4,British Grand Prix,British,0,permanent,medium
+RUS,Williams,20.0,12.0,2020,4,British Grand Prix,British,0,permanent,medium
+SAI,McLaren,7.0,13.0,2020,4,British Grand Prix,British,0,permanent,medium
+GIO,Alfa Romeo Racing,15.0,14.0,2020,4,British Grand Prix,British,0,permanent,medium
+LAT,Williams,18.0,15.0,2020,4,British Grand Prix,British,0,permanent,medium
+GRO,Haas F1 Team,17.0,16.0,2020,4,British Grand Prix,British,0,permanent,medium
+RAI,Alfa Romeo Racing,16.0,17.0,2020,4,British Grand Prix,British,0,permanent,medium
+KVY,AlphaTauri,19.0,18.0,2020,4,British Grand Prix,British,0,permanent,medium
+MAG,Haas F1 Team,14.0,19.0,2020,4,British Grand Prix,British,0,permanent,medium
+HUL,Racing Point,13.0,20.0,2020,4,British Grand Prix,British,0,permanent,medium
+VER,Red Bull Racing,4.0,1.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+HAM,Mercedes,2.0,2.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+BOT,Mercedes,1.0,3.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+LEC,Ferrari,8.0,4.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+ALB,Red Bull Racing,9.0,5.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+STR,Racing Point,6.0,6.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+HUL,Racing Point,3.0,7.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+OCO,Renault,14.0,8.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+NOR,McLaren,10.0,9.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+KVY,AlphaTauri,16.0,10.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+GAS,AlphaTauri,7.0,11.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+VET,Ferrari,11.0,12.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+SAI,McLaren,12.0,13.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+RIC,Renault,5.0,14.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+RAI,Alfa Romeo Racing,20.0,15.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+GRO,Haas F1 Team,13.0,16.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+GIO,Alfa Romeo Racing,19.0,17.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+RUS,Williams,15.0,18.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+LAT,Williams,18.0,19.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+MAG,Haas F1 Team,17.0,20.0,2020,5,70th Anniversary Grand Prix,70th Anniversary,0,permanent,medium
+HAM,Mercedes,1.0,1.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+VER,Red Bull Racing,3.0,2.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+BOT,Mercedes,2.0,3.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+STR,Racing Point,5.0,4.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+PER,Racing Point,4.0,5.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+SAI,McLaren,7.0,6.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+VET,Ferrari,11.0,7.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+ALB,Red Bull Racing,6.0,8.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+GAS,AlphaTauri,10.0,9.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+NOR,McLaren,8.0,10.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+RIC,Renault,13.0,11.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+KVY,AlphaTauri,12.0,12.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+OCO,Renault,15.0,13.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+RAI,Alfa Romeo Racing,14.0,14.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+MAG,Haas F1 Team,16.0,15.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+GIO,Alfa Romeo Racing,20.0,16.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+RUS,Williams,18.0,17.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+LAT,Williams,19.0,18.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+GRO,Haas F1 Team,17.0,19.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+LEC,Ferrari,9.0,20.0,2020,6,Spanish Grand Prix,Spanish,0,permanent,high
+HAM,Mercedes,1.0,1.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+BOT,Mercedes,2.0,2.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+VER,Red Bull Racing,3.0,3.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+RIC,Renault,4.0,4.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+OCO,Renault,6.0,5.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+ALB,Red Bull Racing,5.0,6.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+NOR,McLaren,10.0,7.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+GAS,AlphaTauri,12.0,8.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+STR,Racing Point,9.0,9.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+PER,Racing Point,8.0,10.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+KVY,AlphaTauri,11.0,11.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+RAI,Alfa Romeo Racing,16.0,12.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+VET,Ferrari,14.0,13.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+LEC,Ferrari,13.0,14.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+GRO,Haas F1 Team,17.0,15.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+LAT,Williams,19.0,16.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+MAG,Haas F1 Team,20.0,17.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+GIO,Alfa Romeo Racing,18.0,18.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+RUS,Williams,15.0,19.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+SAI,McLaren,7.0,20.0,2020,7,Belgian Grand Prix,Belgian,0,permanent,low
+GAS,AlphaTauri,10.0,1.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+SAI,McLaren,3.0,2.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+STR,Racing Point,8.0,3.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+NOR,McLaren,6.0,4.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+BOT,Mercedes,2.0,5.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+RIC,Renault,7.0,6.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+HAM,Mercedes,1.0,7.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+OCO,Renault,12.0,8.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+KVY,AlphaTauri,11.0,9.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+PER,Racing Point,4.0,10.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+LAT,Williams,20.0,11.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+GRO,Haas F1 Team,16.0,12.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+RAI,Alfa Romeo Racing,14.0,13.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+RUS,Williams,19.0,14.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+ALB,Red Bull Racing,9.0,15.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+GIO,Alfa Romeo Racing,18.0,16.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+VER,Red Bull Racing,5.0,17.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+LEC,Ferrari,13.0,18.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+MAG,Haas F1 Team,15.0,19.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+VET,Ferrari,17.0,20.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
+HAM,Mercedes,1.0,1.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+BOT,Mercedes,2.0,2.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+ALB,Red Bull Racing,4.0,3.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+RIC,Renault,8.0,4.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+PER,Racing Point,7.0,5.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+NOR,McLaren,11.0,6.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+KVY,AlphaTauri,12.0,7.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+LEC,Ferrari,5.0,8.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+RAI,Alfa Romeo Racing,13.0,9.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+VET,Ferrari,14.0,10.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+RUS,Williams,18.0,11.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+GRO,Haas F1 Team,15.0,12.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+STR,Racing Point,6.0,13.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+OCO,Renault,10.0,14.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+LAT,Williams,19.0,15.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+MAG,Haas F1 Team,20.0,16.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+GIO,Alfa Romeo Racing,17.0,17.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+SAI,McLaren,9.0,18.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+VER,Red Bull Racing,3.0,19.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+GAS,AlphaTauri,16.0,20.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+BOT,Mercedes,3.0,1.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+VER,Red Bull Racing,2.0,2.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+HAM,Mercedes,1.0,3.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+PER,Racing Point,4.0,4.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+RIC,Renault,5.0,5.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+LEC,Ferrari,10.0,6.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+OCO,Renault,7.0,7.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+KVY,AlphaTauri,11.0,8.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+GAS,AlphaTauri,9.0,9.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+ALB,Red Bull Racing,15.0,10.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+GIO,Alfa Romeo Racing,17.0,11.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+MAG,Haas F1 Team,18.0,12.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+VET,Ferrari,14.0,13.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+RAI,Alfa Romeo Racing,19.0,14.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+NOR,McLaren,8.0,15.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+LAT,Williams,20.0,16.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+GRO,Haas F1 Team,16.0,17.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+RUS,Williams,13.0,18.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+SAI,McLaren,6.0,19.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+STR,Racing Point,12.0,20.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
+HAM,Mercedes,2.0,1.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+VER,Red Bull Racing,3.0,2.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+RIC,Renault,6.0,3.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+PER,Racing Point,9.0,4.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+SAI,McLaren,10.0,5.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+GAS,AlphaTauri,12.0,6.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+LEC,Ferrari,4.0,7.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+HUL,Racing Point,20.0,8.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+GRO,Haas F1 Team,16.0,9.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+GIO,Alfa Romeo Racing,14.0,10.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+VET,Ferrari,11.0,11.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+RAI,Alfa Romeo Racing,19.0,12.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+MAG,Haas F1 Team,15.0,13.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+LAT,Williams,18.0,14.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+KVY,AlphaTauri,13.0,15.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+NOR,McLaren,8.0,16.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+ALB,Red Bull Racing,5.0,17.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+OCO,Renault,7.0,18.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+BOT,Mercedes,1.0,19.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+RUS,Williams,17.0,20.0,2020,11,Eifel Grand Prix,Eifel,1,permanent,low
+HAM,Mercedes,1.0,1.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+BOT,Mercedes,2.0,2.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+VER,Red Bull Racing,3.0,3.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+LEC,Ferrari,4.0,4.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+GAS,AlphaTauri,9.0,5.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+SAI,McLaren,7.0,6.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+PER,Racing Point,5.0,7.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+OCO,Renault,11.0,8.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+RIC,Renault,10.0,9.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+VET,Ferrari,15.0,10.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+RAI,Alfa Romeo Racing,16.0,11.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+ALB,Red Bull Racing,6.0,12.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+NOR,McLaren,8.0,13.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+RUS,Williams,14.0,14.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+GIO,Alfa Romeo Racing,17.0,15.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+MAG,Haas F1 Team,19.0,16.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+GRO,Haas F1 Team,18.0,17.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+LAT,Williams,20.0,18.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+KVY,AlphaTauri,13.0,19.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+STR,Racing Point,12.0,20.0,2020,12,Portuguese Grand Prix,Portuguese,0,permanent,medium
+HAM,Mercedes,2.0,1.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+BOT,Mercedes,1.0,2.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+RIC,Renault,5.0,3.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+KVY,AlphaTauri,8.0,4.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+LEC,Ferrari,7.0,5.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+PER,Racing Point,11.0,6.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+SAI,McLaren,10.0,7.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+NOR,McLaren,9.0,8.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+RAI,Alfa Romeo Racing,18.0,9.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+GIO,Alfa Romeo Racing,20.0,10.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+LAT,Williams,19.0,11.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+VET,Ferrari,14.0,12.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+STR,Racing Point,15.0,13.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+GRO,Haas F1 Team,16.0,14.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+ALB,Red Bull Racing,6.0,15.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+RUS,Williams,13.0,16.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+VER,Red Bull Racing,3.0,17.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+MAG,Haas F1 Team,17.0,18.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+OCO,Renault,12.0,19.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+GAS,AlphaTauri,4.0,20.0,2020,13,Emilia Romagna Grand Prix,Emilia Romagna,0,permanent,medium
+HAM,Mercedes,6.0,1.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+PER,Racing Point,3.0,2.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+VET,Ferrari,11.0,3.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+LEC,Ferrari,12.0,4.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+SAI,McLaren,15.0,5.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+VER,Red Bull Racing,2.0,6.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+ALB,Red Bull Racing,4.0,7.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+NOR,McLaren,14.0,8.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+STR,Racing Point,1.0,9.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+RIC,Renault,5.0,10.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+OCO,Renault,7.0,11.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+KVY,AlphaTauri,16.0,12.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+GAS,AlphaTauri,19.0,13.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+BOT,Mercedes,9.0,14.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+RAI,Alfa Romeo Racing,8.0,15.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+MAG,Haas F1 Team,13.0,17.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+GRO,Haas F1 Team,17.0,18.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+GIO,Alfa Romeo Racing,10.0,20.0,2020,14,Turkish Grand Prix,Turkish,1,permanent,medium
+HAM,Mercedes,1.0,1.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+VER,Red Bull Racing,3.0,2.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+ALB,Red Bull Racing,4.0,3.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+NOR,McLaren,9.0,4.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+SAI,McLaren,15.0,5.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+GAS,AlphaTauri,8.0,6.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+RIC,Renault,6.0,7.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+BOT,Mercedes,2.0,8.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+OCO,Renault,7.0,9.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+LEC,Ferrari,12.0,10.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+KVY,AlphaTauri,10.0,11.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+RUS,Williams,14.0,12.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+VET,Ferrari,11.0,13.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+LAT,Williams,20.0,14.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+RAI,Alfa Romeo Racing,17.0,15.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+GIO,Alfa Romeo Racing,16.0,16.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+MAG,Haas F1 Team,18.0,17.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+PER,Racing Point,5.0,18.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+STR,Racing Point,13.0,19.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+GRO,Haas F1 Team,19.0,20.0,2020,15,Bahrain Grand Prix,Bahrain,0,permanent,medium
+PER,Racing Point,5.0,1.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+OCO,Renault,11.0,2.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+STR,Racing Point,10.0,3.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+SAI,McLaren,8.0,4.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+RIC,Renault,7.0,5.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+ALB,Red Bull Racing,12.0,6.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+KVY,AlphaTauri,6.0,7.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+BOT,Mercedes,1.0,8.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+RUS,Mercedes,2.0,9.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+NOR,McLaren,19.0,10.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+GAS,AlphaTauri,9.0,11.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+VET,Ferrari,13.0,12.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+GIO,Alfa Romeo Racing,14.0,13.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+RAI,Alfa Romeo Racing,18.0,14.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+MAG,Haas F1 Team,15.0,15.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+AIT,Williams,17.0,16.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+FIT,Haas F1 Team,20.0,17.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+LAT,Williams,16.0,18.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+VER,Red Bull Racing,3.0,19.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+LEC,Ferrari,4.0,20.0,2020,16,Sakhir Grand Prix,Sakhir,0,permanent,medium
+VER,Red Bull Racing,1.0,1.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+BOT,Mercedes,2.0,2.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+HAM,Mercedes,3.0,3.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+ALB,Red Bull Racing,5.0,4.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+NOR,McLaren,4.0,5.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+SAI,McLaren,6.0,6.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+RIC,Renault,11.0,7.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+GAS,AlphaTauri,9.0,8.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+OCO,Renault,10.0,9.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+STR,Racing Point,8.0,10.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+KVY,AlphaTauri,7.0,11.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+RAI,Alfa Romeo Racing,15.0,12.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+LEC,Ferrari,12.0,13.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+VET,Ferrari,13.0,14.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+RUS,Williams,16.0,15.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+GIO,Alfa Romeo Racing,14.0,16.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+LAT,Williams,18.0,17.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+MAG,Haas F1 Team,20.0,18.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+FIT,Haas F1 Team,17.0,19.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+PER,Racing Point,19.0,20.0,2020,17,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+HAM,Mercedes,2.0,1.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+VER,Red Bull Racing,1.0,2.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+BOT,Mercedes,3.0,3.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+NOR,McLaren,7.0,4.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+LEC,Ferrari,4.0,6.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+RIC,McLaren,6.0,7.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+SAI,Ferrari,8.0,8.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+TSU,AlphaTauri,13.0,9.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+STR,Aston Martin,10.0,10.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+RAI,Alfa Romeo Racing,14.0,11.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+GIO,Alfa Romeo Racing,12.0,12.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+OCO,Alpine,16.0,13.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+RUS,Williams,15.0,14.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+VET,Aston Martin,20.0,15.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+MSC,Haas F1 Team,18.0,16.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+GAS,AlphaTauri,5.0,17.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+LAT,Williams,17.0,18.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+ALO,Alpine,9.0,19.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+MAZ,Haas F1 Team,19.0,20.0,2021,1,Bahrain Grand Prix,Bahrain,0,permanent,medium
+VER,Red Bull Racing,3.0,1.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+HAM,Mercedes,1.0,2.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+NOR,McLaren,7.0,3.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+LEC,Ferrari,4.0,4.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+SAI,Ferrari,11.0,5.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+RIC,McLaren,6.0,6.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+GAS,AlphaTauri,5.0,7.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+STR,Aston Martin,10.0,8.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+OCO,Alpine,9.0,9.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+ALO,Alpine,15.0,10.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+PER,Red Bull Racing,2.0,11.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+TSU,AlphaTauri,20.0,12.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+RAI,Alfa Romeo Racing,16.0,13.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+GIO,Alfa Romeo Racing,17.0,14.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+MSC,Haas F1 Team,18.0,16.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+MAZ,Haas F1 Team,19.0,17.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+BOT,Mercedes,8.0,18.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+RUS,Williams,12.0,19.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+LAT,Williams,14.0,20.0,2021,2,Emilia Romagna Grand Prix,Emilia Romagna,1,permanent,medium
+HAM,Mercedes,2.0,1.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+VER,Red Bull Racing,3.0,2.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+BOT,Mercedes,1.0,3.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+PER,Red Bull Racing,4.0,4.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+NOR,McLaren,7.0,5.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+LEC,Ferrari,8.0,6.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+OCO,Alpine,6.0,7.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+ALO,Alpine,13.0,8.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+RIC,McLaren,16.0,9.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+GAS,AlphaTauri,9.0,10.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+SAI,Ferrari,5.0,11.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+GIO,Alfa Romeo Racing,12.0,12.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+VET,Aston Martin,10.0,13.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+STR,Aston Martin,17.0,14.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+TSU,AlphaTauri,14.0,15.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+RUS,Williams,11.0,16.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+MSC,Haas F1 Team,19.0,17.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+LAT,Williams,18.0,18.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+MAZ,Haas F1 Team,20.0,19.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+RAI,Alfa Romeo Racing,15.0,20.0,2021,3,Portuguese Grand Prix,Portuguese,0,permanent,medium
+HAM,Mercedes,1.0,1.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+VER,Red Bull Racing,2.0,2.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+BOT,Mercedes,3.0,3.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+LEC,Ferrari,4.0,4.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+PER,Red Bull Racing,8.0,5.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+RIC,McLaren,7.0,6.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+SAI,Ferrari,6.0,7.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+NOR,McLaren,9.0,8.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+OCO,Alpine,5.0,9.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+GAS,AlphaTauri,12.0,10.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+STR,Aston Martin,11.0,11.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+RAI,Alfa Romeo Racing,17.0,12.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+VET,Aston Martin,13.0,13.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+RUS,Williams,15.0,14.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+GIO,Alfa Romeo Racing,14.0,15.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+LAT,Williams,19.0,16.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+ALO,Alpine,10.0,17.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+MSC,Haas F1 Team,18.0,18.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+MAZ,Haas F1 Team,20.0,19.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+TSU,AlphaTauri,16.0,20.0,2021,4,Spanish Grand Prix,Spanish,0,permanent,high
+VER,Red Bull Racing,2.0,1.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+SAI,Ferrari,4.0,2.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+NOR,McLaren,5.0,3.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+PER,Red Bull Racing,9.0,4.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+VET,Aston Martin,8.0,5.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+GAS,AlphaTauri,6.0,6.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+HAM,Mercedes,7.0,7.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+STR,Aston Martin,13.0,8.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+OCO,Alpine,11.0,9.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+GIO,Alfa Romeo Racing,10.0,10.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+RAI,Alfa Romeo Racing,14.0,11.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+RIC,McLaren,12.0,12.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+ALO,Alpine,17.0,13.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+RUS,Williams,15.0,14.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+LAT,Williams,18.0,15.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+TSU,AlphaTauri,16.0,16.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+MAZ,Haas F1 Team,19.0,17.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+MSC,Haas F1 Team,20.0,18.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+BOT,Mercedes,3.0,19.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+LEC,Ferrari,1.0,20.0,2021,5,Monaco Grand Prix,Monaco,0,street,high
+PER,Red Bull Racing,6.0,1.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+VET,Aston Martin,11.0,2.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+GAS,AlphaTauri,4.0,3.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+LEC,Ferrari,1.0,4.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+NOR,McLaren,9.0,5.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+ALO,Alpine,8.0,6.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+TSU,AlphaTauri,7.0,7.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+SAI,Ferrari,5.0,8.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+RIC,McLaren,13.0,9.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+RAI,Alfa Romeo Racing,14.0,10.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+GIO,Alfa Romeo Racing,20.0,11.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+BOT,Mercedes,10.0,12.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+MSC,Haas F1 Team,17.0,13.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+MAZ,Haas F1 Team,18.0,14.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+HAM,Mercedes,2.0,15.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+LAT,Williams,16.0,16.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+RUS,Williams,15.0,17.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+VER,Red Bull Racing,3.0,18.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+STR,Aston Martin,19.0,19.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+OCO,Alpine,12.0,20.0,2021,6,Azerbaijan Grand Prix,Azerbaijan,0,street,low
+VER,Red Bull Racing,1.0,1.0,2021,7,French Grand Prix,French,0,permanent,medium
+HAM,Mercedes,2.0,2.0,2021,7,French Grand Prix,French,0,permanent,medium
+PER,Red Bull Racing,4.0,3.0,2021,7,French Grand Prix,French,0,permanent,medium
+BOT,Mercedes,3.0,4.0,2021,7,French Grand Prix,French,0,permanent,medium
+NOR,McLaren,8.0,5.0,2021,7,French Grand Prix,French,0,permanent,medium
+RIC,McLaren,10.0,6.0,2021,7,French Grand Prix,French,0,permanent,medium
+GAS,AlphaTauri,6.0,7.0,2021,7,French Grand Prix,French,0,permanent,medium
+ALO,Alpine,9.0,8.0,2021,7,French Grand Prix,French,0,permanent,medium
+VET,Aston Martin,12.0,9.0,2021,7,French Grand Prix,French,0,permanent,medium
+STR,Aston Martin,19.0,10.0,2021,7,French Grand Prix,French,0,permanent,medium
+SAI,Ferrari,5.0,11.0,2021,7,French Grand Prix,French,0,permanent,medium
+RUS,Williams,14.0,12.0,2021,7,French Grand Prix,French,0,permanent,medium
+OCO,Alpine,11.0,14.0,2021,7,French Grand Prix,French,0,permanent,medium
+GIO,Alfa Romeo Racing,13.0,15.0,2021,7,French Grand Prix,French,0,permanent,medium
+LEC,Ferrari,7.0,16.0,2021,7,French Grand Prix,French,0,permanent,medium
+RAI,Alfa Romeo Racing,17.0,17.0,2021,7,French Grand Prix,French,0,permanent,medium
+LAT,Williams,16.0,18.0,2021,7,French Grand Prix,French,0,permanent,medium
+MSC,Haas F1 Team,15.0,19.0,2021,7,French Grand Prix,French,0,permanent,medium
+MAZ,Haas F1 Team,18.0,20.0,2021,7,French Grand Prix,French,0,permanent,medium
+VER,Red Bull Racing,1.0,1.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+HAM,Mercedes,2.0,2.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+BOT,Mercedes,5.0,3.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+PER,Red Bull Racing,4.0,4.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+NOR,McLaren,3.0,5.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+SAI,Ferrari,12.0,6.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+LEC,Ferrari,7.0,7.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+STR,Aston Martin,9.0,8.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+ALO,Alpine,8.0,9.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+TSU,AlphaTauri,11.0,10.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+RAI,Alfa Romeo Racing,18.0,11.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+VET,Aston Martin,14.0,12.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+RIC,McLaren,13.0,13.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+OCO,Alpine,17.0,14.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+GIO,Alfa Romeo Racing,15.0,15.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+MSC,Haas F1 Team,19.0,16.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+LAT,Williams,16.0,17.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+MAZ,Haas F1 Team,20.0,18.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+RUS,Williams,10.0,19.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
+GAS,AlphaTauri,6.0,20.0,2021,8,Styrian Grand Prix,Styrian,0,permanent,medium
