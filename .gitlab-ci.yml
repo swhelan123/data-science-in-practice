@@ -1,0 +1,16 @@
+collect-f1-data:
+  image: python:3.11
+  tags:
+    - rpi
+  cache:
+    key: fastf1-data-v1
+    paths:
+      - data/raw/f1/cache/
+  before_script:
+    - pip install -r requirements.txt jupyter nbconvert
+    - mkdir -p data/raw/f1/cache
+  script:
+    - jupyter nbconvert --to notebook --execute notebooks/1000_data/1000_collect_f1_race_results.ipynb
+  artifacts:
+    paths:
+      - data/raw/f1/all_seasons_race_results.csv

@@ -1,0 +1,68 @@
+name: Collect F1 Qualifying Data
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Monday 10:00 UTC — after race weekends, offset from the race results job
+    - cron: '0 10 * * 1'
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt jupyter nbconvert
+
+      - name: Create cache directory
+        run: mkdir -p data/raw/f1/cache
+
+      - name: Restore FastF1 cache
+        uses: actions/cache@v4
+        with:
+          path: data/raw/f1/cache
+          # stable key — same cache reused across runs so each run builds on the last
+          key: fastf1-qualifying-${{ runner.os }}-2020-2025
+          restore-keys: |
+            fastf1-qualifying-${{ runner.os }}-
+            fastf1-${{ runner.os }}-
+
+      - name: Execute qualifying notebook
+        run: |
+          jupyter nbconvert \
+            --to notebook \
+            --execute \
+            --ExecutePreprocessor.timeout=5400 \
+            notebooks/1000_data/1101_collect_f1_qualifying.ipynb \
+            --output executed_notebook.ipynb
+
+      - name: Upload qualifying CSV
+        uses: actions/upload-artifact@v4
+        with:
+          name: f1-qualifying-${{ github.run_number }}
+          path: data/raw/f1/1101_all_seasons_qualifying.csv
+          retention-days: 90
+
+      # Cache is also uploaded as a downloadable artifact so you can grab it locally
+      # and skip re-downloading everything. Note: can be several hundred MB.
+      - name: Upload FastF1 cache
+        uses: actions/upload-artifact@v4
+        with:
+          name: fastf1-cache-${{ github.run_number }}
+          path: data/raw/f1/cache/
+          retention-days: 30
+
+      - name: Upload executed notebook
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: executed-qualifying-notebook-${{ github.run_number }}
+          path: notebooks/1000_data/executed_notebook.ipynb
+          retention-days: 14
