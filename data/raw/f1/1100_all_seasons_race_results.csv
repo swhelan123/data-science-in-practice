@@ -156,26 +156,26 @@ VER,Red Bull Racing,5.0,17.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
 LEC,Ferrari,13.0,18.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
 MAG,Haas F1 Team,15.0,19.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
 VET,Ferrari,17.0,20.0,2020,8,Italian Grand Prix,Italian,0,permanent,low
-HAM,Mercedes,1.0,1.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-BOT,Mercedes,2.0,2.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-ALB,Red Bull Racing,4.0,3.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-RIC,Renault,8.0,4.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-PER,Racing Point,7.0,5.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-NOR,McLaren,11.0,6.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-KVY,AlphaTauri,12.0,7.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-LEC,Ferrari,5.0,8.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-RAI,Alfa Romeo Racing,13.0,9.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-VET,Ferrari,14.0,10.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-RUS,Williams,18.0,11.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-GRO,Haas F1 Team,15.0,12.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-STR,Racing Point,6.0,13.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-OCO,Renault,10.0,14.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-LAT,Williams,19.0,15.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-MAG,Haas F1 Team,20.0,16.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-GIO,Alfa Romeo Racing,17.0,17.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-SAI,McLaren,9.0,18.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-VER,Red Bull Racing,3.0,19.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
-GAS,AlphaTauri,16.0,20.0,2020,9,Tuscan Grand Prix,Tuscan,0,,
+HAM,Mercedes,1.0,1.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+BOT,Mercedes,2.0,2.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+ALB,Red Bull Racing,4.0,3.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+RIC,Renault,8.0,4.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+PER,Racing Point,7.0,5.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+NOR,McLaren,11.0,6.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+KVY,AlphaTauri,12.0,7.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+LEC,Ferrari,5.0,8.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+RAI,Alfa Romeo Racing,13.0,9.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+VET,Ferrari,14.0,10.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+RUS,Williams,18.0,11.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+GRO,Haas F1 Team,15.0,12.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+STR,Racing Point,6.0,13.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+OCO,Renault,10.0,14.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+LAT,Williams,19.0,15.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+MAG,Haas F1 Team,20.0,16.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+GIO,Alfa Romeo Racing,17.0,17.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+SAI,McLaren,9.0,18.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+VER,Red Bull Racing,3.0,19.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
+GAS,AlphaTauri,16.0,20.0,2020,9,Tuscan Grand Prix,Tuscan,0,permanent,high
 BOT,Mercedes,3.0,1.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
 VER,Red Bull Racing,2.0,2.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
 HAM,Mercedes,1.0,3.0,2020,10,Russian Grand Prix,Russian,0,permanent,medium
@@ -1350,6 +1350,26 @@ MAG,Haas F1 Team,13.0,17.0,2023,8,Canadian Grand Prix,Canadian,0,permanent,mediu
 DEV,AlphaTauri,17.0,18.0,2023,8,Canadian Grand Prix,Canadian,0,permanent,medium
 RUS,Mercedes,4.0,19.0,2023,8,Canadian Grand Prix,Canadian,0,permanent,medium
 SAR,Williams,18.0,20.0,2023,8,Canadian Grand Prix,Canadian,0,permanent,medium
+VER,Red Bull Racing,1.0,1.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+LEC,Ferrari,2.0,2.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+PER,Red Bull Racing,15.0,3.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+NOR,McLaren,4.0,4.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+ALO,Aston Martin,7.0,5.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+SAI,Ferrari,3.0,6.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+RUS,Mercedes,11.0,7.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+HAM,Mercedes,5.0,8.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+STR,Aston Martin,6.0,9.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+GAS,Alpine,9.0,10.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+ALB,Williams,10.0,11.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+ZHO,Alfa Romeo,17.0,12.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+SAR,Williams,18.0,13.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+OCO,Alpine,12.0,14.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+BOT,Alfa Romeo,14.0,15.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+PIA,McLaren,13.0,16.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+DEV,AlphaTauri,20.0,17.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+MAG,Haas F1 Team,19.0,18.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+TSU,AlphaTauri,16.0,19.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
+HUL,Haas F1 Team,8.0,20.0,2023,9,Austrian Grand Prix,Austrian,1,permanent,medium
 VER,Red Bull Racing,1.0,1.0,2023,10,British Grand Prix,British,0,permanent,medium
 NOR,McLaren,2.0,2.0,2023,10,British Grand Prix,British,0,permanent,medium
 HAM,Mercedes,7.0,3.0,2023,10,British Grand Prix,British,0,permanent,medium
@@ -1666,6 +1686,26 @@ OCO,Alpine,15.0,16.0,2024,3,Australian Grand Prix,Australian,0,permanent,medium
 RUS,Mercedes,7.0,17.0,2024,3,Australian Grand Prix,Australian,0,permanent,medium
 HAM,Mercedes,11.0,18.0,2024,3,Australian Grand Prix,Australian,0,permanent,medium
 VER,Red Bull Racing,1.0,19.0,2024,3,Australian Grand Prix,Australian,0,permanent,medium
+VER,Red Bull Racing,1.0,1.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+PER,Red Bull Racing,2.0,2.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+SAI,Ferrari,4.0,3.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+LEC,Ferrari,8.0,4.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+NOR,McLaren,3.0,5.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+ALO,Aston Martin,5.0,6.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+RUS,Mercedes,9.0,7.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+PIA,McLaren,6.0,8.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+HAM,Mercedes,7.0,9.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+TSU,RB,10.0,10.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+HUL,Haas F1 Team,12.0,11.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+STR,Aston Martin,16.0,12.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+MAG,Haas F1 Team,18.0,13.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+BOT,Kick Sauber,13.0,14.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+OCO,Alpine,15.0,15.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+GAS,Alpine,17.0,16.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+SAR,Williams,19.0,17.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+ZHO,Kick Sauber,20.0,18.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+RIC,RB,11.0,19.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
+ALB,Williams,14.0,20.0,2024,4,Japanese Grand Prix,Japanese,0,permanent,high
 VER,Red Bull Racing,1.0,1.0,2024,5,Chinese Grand Prix,Chinese,0,permanent,medium
 NOR,McLaren,4.0,2.0,2024,5,Chinese Grand Prix,Chinese,0,permanent,medium
 PER,Red Bull Racing,2.0,3.0,2024,5,Chinese Grand Prix,Chinese,0,permanent,medium
@@ -1966,6 +2006,105 @@ BOT,Kick Sauber,16.0,17.0,2024,19,United States Grand Prix,United States,0,perma
 OCO,Alpine,12.0,18.0,2024,19,United States Grand Prix,United States,0,permanent,medium
 ZHO,Kick Sauber,18.0,19.0,2024,19,United States Grand Prix,United States,0,permanent,medium
 HAM,Mercedes,17.0,20.0,2024,19,United States Grand Prix,United States,0,permanent,medium
+SAI,Ferrari,1.0,1.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+NOR,McLaren,3.0,2.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+LEC,Ferrari,4.0,3.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+HAM,Mercedes,6.0,4.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+RUS,Mercedes,5.0,5.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+VER,Red Bull Racing,2.0,6.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+MAG,Haas F1 Team,7.0,7.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+PIA,McLaren,17.0,8.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+HUL,Haas F1 Team,10.0,9.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+GAS,Alpine,8.0,10.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+STR,Aston Martin,14.0,11.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+COL,Williams,16.0,12.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+BOT,Kick Sauber,15.0,14.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+ZHO,Kick Sauber,19.0,15.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+LAW,RB,12.0,16.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+PER,Red Bull Racing,18.0,17.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+ALO,Aston Martin,13.0,18.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+ALB,Williams,9.0,19.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+TSU,RB,11.0,20.0,2024,20,Mexico City Grand Prix,Mexico City,0,permanent,medium
+VER,Red Bull Racing,17.0,1.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+OCO,Alpine,4.0,2.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+GAS,Alpine,13.0,3.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+RUS,Mercedes,2.0,4.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+LEC,Ferrari,6.0,5.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+NOR,McLaren,1.0,6.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+TSU,RB,3.0,7.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+PIA,McLaren,8.0,8.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+LAW,RB,5.0,9.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+HAM,Mercedes,14.0,10.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+PER,Red Bull Racing,12.0,11.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+BEA,Haas F1 Team,15.0,12.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+BOT,Kick Sauber,11.0,13.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+ALO,Aston Martin,9.0,14.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+ZHO,Kick Sauber,19.0,15.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+SAI,Ferrari,20.0,16.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+COL,Williams,16.0,17.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+ALB,Williams,7.0,18.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+STR,Aston Martin,10.0,19.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+HUL,Haas F1 Team,18.0,20.0,2024,21,São Paulo Grand Prix,São Paulo,1,permanent,medium
+RUS,Mercedes,1.0,1.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+HAM,Mercedes,10.0,2.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+SAI,Ferrari,2.0,3.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+LEC,Ferrari,4.0,4.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+VER,Red Bull Racing,5.0,5.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+NOR,McLaren,6.0,6.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+PIA,McLaren,8.0,7.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+HUL,Haas F1 Team,9.0,8.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+TSU,RB,7.0,9.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+PER,Red Bull Racing,15.0,10.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+ALO,Aston Martin,16.0,11.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+MAG,Haas F1 Team,12.0,12.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+ZHO,Kick Sauber,13.0,13.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+COL,Williams,20.0,14.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+STR,Aston Martin,18.0,15.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+LAW,RB,14.0,16.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+OCO,Alpine,11.0,17.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+BOT,Kick Sauber,19.0,18.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+ALB,Williams,17.0,19.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+GAS,Alpine,3.0,20.0,2024,22,Las Vegas Grand Prix,Las Vegas,0,street,low
+VER,Red Bull Racing,2.0,1.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+LEC,Ferrari,5.0,2.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+PIA,McLaren,4.0,3.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+RUS,Mercedes,1.0,4.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+GAS,Alpine,11.0,5.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+SAI,Ferrari,7.0,6.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+ALO,Aston Martin,8.0,7.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+ZHO,Kick Sauber,12.0,8.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+MAG,Haas F1 Team,10.0,9.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+NOR,McLaren,3.0,10.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+BOT,Kick Sauber,13.0,11.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+HAM,Mercedes,6.0,12.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+TSU,RB,14.0,13.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+LAW,RB,17.0,14.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+ALB,Williams,16.0,15.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+HUL,Haas F1 Team,18.0,16.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+PER,Red Bull Racing,9.0,17.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+STR,Aston Martin,15.0,18.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+COL,Williams,19.0,19.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+OCO,Alpine,20.0,20.0,2024,23,Qatar Grand Prix,Qatar,0,permanent,medium
+NOR,McLaren,1.0,1.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+SAI,Ferrari,3.0,2.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+LEC,Ferrari,19.0,3.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+HAM,Mercedes,16.0,4.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+RUS,Mercedes,6.0,5.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+VER,Red Bull Racing,4.0,6.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+GAS,Alpine,5.0,7.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+HUL,Haas F1 Team,7.0,8.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+ALO,Aston Martin,8.0,9.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+PIA,McLaren,2.0,10.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+ALB,Williams,18.0,11.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+TSU,RB,11.0,12.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+ZHO,Kick Sauber,15.0,13.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+STR,Aston Martin,13.0,14.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+DOO,Alpine,17.0,15.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+MAG,Haas F1 Team,14.0,16.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+LAW,RB,12.0,17.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+BOT,Kick Sauber,9.0,18.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+COL,Williams,20.0,19.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
+PER,Red Bull Racing,10.0,20.0,2024,24,Abu Dhabi Grand Prix,Abu Dhabi,0,permanent,medium
 NOR,McLaren,1.0,1.0,2025,1,Australian Grand Prix,Australian,1,permanent,medium
 VER,Red Bull Racing,3.0,2.0,2025,1,Australian Grand Prix,Australian,1,permanent,medium
 RUS,Mercedes,4.0,3.0,2025,1,Australian Grand Prix,Australian,1,permanent,medium
